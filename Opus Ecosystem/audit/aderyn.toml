@@ -1,0 +1,5 @@
+version = 1
+root = "."
+src = "src/"
+exclude = ["/lib/", "/out/", "/out_ir/", "/cache/", "/cache_ir/", "/test/", "/test_ir/"]
+

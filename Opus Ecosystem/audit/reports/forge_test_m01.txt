@@ -1,0 +1,13 @@
+Compiling 1 files with Solc 0.8.20
+Solc 0.8.20 finished in 812.13ms
+Compiler run successful!
+
+Ran 1 test for test/OpusCoda.t.sol:OpusCodaTest
+[PASS] test_PUB_M01_zeroSlippageSwapBackTriggeredByTransfer() (gas: 9777106)
+Logs:
+  OPUS distributor PLS gained from single 1-wei trigger: 13115941822302391330170
+  CODA distributor totalDividends PLSX gained from single 1-wei trigger: 29371
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 44.05ms (28.27ms CPU time)
+
+Ran 1 test suite in 61.58ms (44.05ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

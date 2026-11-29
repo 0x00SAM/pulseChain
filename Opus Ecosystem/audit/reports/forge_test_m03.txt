@@ -1,0 +1,14 @@
+Compiling 1 files with Solc 0.8.20
+Solc 0.8.20 finished in 650.27ms
+Compiler run successful!
+
+Ran 1 test for test/OpusCoda.t.sol:OpusCodaTest
+[PASS] test_PUB_M03_smaugBagPassingBoost() (gas: 11444630)
+Logs:
+  Bought SMAUG: 6477814
+  w1 OPUS bal: 265 weighted share: 318
+  w2 OPUS bal: 265 weighted share: 318
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 7.76s (7.74s CPU time)
+
+Ran 1 test suite in 7.78s (7.76s CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

@@ -1,0 +1,45 @@
+{
+  "block": 28182196,
+  "psAdmins": [
+    "0x886bb5fcdffae6e8cb3f7ec7d51ff83fc611eef6"
+  ],
+  "psResolver": "0x4b91fd8acd49163cf9ecd68962c72415dc6eca92",
+  "privilegedNonZeroThirdPartyCount": 0,
+  "rows": [
+    {
+      "token": "SMAUG",
+      "tokenAddress": "0xf4754Aa585caBf38537A68660469A17E203D8632",
+      "spenderLabel": "SmaugStaking",
+      "spenderAddress": "0x8Fa4a2f0E465d63C287d4147638d5514bDE2f38D",
+      "spenderKind": "protocol",
+      "approvalEvents": 155,
+      "distinctOwners": 41,
+      "liveNonZeroAllowances": 3,
+      "unlimitedAllowances": 1,
+      "totalExposureWei": "4269422141127349357849646",
+      "holders": [
+        {
+          "owner": "0x2a73daa1048bd7bce2677ee2f9a2f8af54429eef",
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "balance": "3069422141127349357849646",
+          "exposure": "3069422141127349357849646",
+          "unlimited": true
+        },
+        {
+          "owner": "0xbac2f39b3e8f9c34dba04adea998cba46ebbb43d",
+          "allowance": "1000000000000000000000000",
+          "balance": "7063699128289794392803364",
+          "exposure": "1000000000000000000000000",
+          "unlimited": false
+        },
+        {
+          "owner": "0xbc10178f12a6ae4fe5a7ca87ab0aa44c5de76fcc",
+          "allowance": "200000000000000000000000",
+          "balance": "3161054887888274342523907",
+          "exposure": "200000000000000000000000",
+          "unlimited": false
+        }
+      ]
+    }
+  ]
+}

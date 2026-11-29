@@ -1,0 +1,35 @@
+No files changed, compilation skipped
+
+Ran 3 tests for test/OpusCoda.t.sol:OpusCodaTest
+[PASS] test_PUB_H02_contractHolderDividendsLost() (gas: 10762579)
+Logs:
+  RevertingHolder unpaid PLS before transfer (wei): 859977935456021850
+  RevertingHolder unpaid PLS after transfer (wei): 0
+  RevertingHolder realised PLS (wei): 0
+
+[PASS] test_PUB_M01_zeroSlippageSwapBackTriggeredByTransfer() (gas: 9777106)
+Logs:
+  OPUS distributor PLS gained from single 1-wei trigger: 13115941822302391330170
+  CODA distributor totalDividends PLSX gained from single 1-wei trigger: 29371
+
+[PASS] test_PUB_M03_smaugBagPassingBoost() (gas: 11444630)
+Logs:
+  Bought SMAUG: 6477814
+  w1 OPUS bal: 265 weighted share: 318
+  w2 OPUS bal: 265 weighted share: 318
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 101.78ms (80.76ms CPU time)
+
+Ran 1 test for test/Smaug.t.sol:SmaugTest
+[PASS] test_PUB_M02_sellDrainsAccumulatedPlsWithZeroSlippage() (gas: 3158905)
+Logs:
+  SMAUG contract PLS before: 202965
+  SMAUG contract token bal before: 15235
+  SMAUG currentSwapThreshold: 60493
+  SMAUG contract token bal after buy: 77734
+  SMAUG contract PLS after sell: 166691
+  Vault PLS gained: 497713
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 45.10ms (8.50ms CPU time)
+
+Ran 2 test suites in 164.85ms (146.88ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)

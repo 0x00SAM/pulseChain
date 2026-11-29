@@ -1,0 +1,12 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/OpusCoda.t.sol:OpusCodaTest
+[PASS] test_PUB_H02_contractHolderDividendsLost() (gas: 10762579)
+Logs:
+  RevertingHolder unpaid PLS before transfer (wei): 859977935456021850
+  RevertingHolder unpaid PLS after transfer (wei): 0
+  RevertingHolder realised PLS (wei): 0
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 43.54ms (27.13ms CPU time)
+
+Ran 1 test suite in 59.72ms (43.54ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

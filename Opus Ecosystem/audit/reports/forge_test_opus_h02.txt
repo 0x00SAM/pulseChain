@@ -1,0 +1,16 @@
+No files changed, compilation skipped
+[2m2026-11-29T18:01:31.032162Z[0m [31mERROR[0m [2msharedbackend[0m[2m:[0m Failed to send/recv `storage` [3merr[0m[2m=[0mfailed to get storage for 0x07AB260B666f4557755dEAbb152AdD90df7F3644 at 109667887228057451239281454560286030642446685062790263033173812248971892753744: error sending request for url (https://rpc.pulsechain.com/); client error (SendRequest); connection error; timed out [3maddress[0m[2m=[0m0x07AB260B666f4557755dEAbb152AdD90df7F3644 [3mindex[0m[2m=[0m109667887228057451239281454560286030642446685062790263033173812248971892753744
+
+Ran 1 test for test/OpusCoda.t.sol:OpusCodaTest
+[FAIL: EVM error; database error: failed to get storage for 0x07AB260B666f4557755dEAbb152AdD90df7F3644 at 109667887228057451239281454560286030642446685062790263033173812248971892753744: error sending request for url (https://rpc.pulsechain.com/); client error (SendRequest); connection error; timed out] test_PUB_H02_contractHolderDividendsLost() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 42.72s (42.20s CPU time)
+
+Ran 1 test suite in 42.73s (42.72s CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/OpusCoda.t.sol:OpusCodaTest
+[FAIL: EVM error; database error: failed to get storage for 0x07AB260B666f4557755dEAbb152AdD90df7F3644 at 109667887228057451239281454560286030642446685062790263033173812248971892753744: error sending request for url (https://rpc.pulsechain.com/); client error (SendRequest); connection error; timed out] test_PUB_H02_contractHolderDividendsLost() (gas: 0)
+
+Encountered a total of 1 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
