@@ -23,6 +23,20 @@ restricting `newPendingTransactions` subscriptions or the `txpool_content`
 extension. The code's subscription design does not establish that every public
 RPC exposes those feeds.
 
+## Explorers
+
+- [PulseChain Scan](https://scan.pulsechain.com/) is the chain's explorer
+  launcher. Its landing page describes itself as a list of links to explore the
+  chain and provides a **Launch PulseChain Explorer** link.
+- [OtterScan](https://otter.pulsechain.com/) provides transaction detail pages.
+  These expose mined transaction status, block position, transaction type, fee
+  fields, logs, and traces. The root app is client-rendered; a direct transaction
+  URL is useful when inspecting a specific confirmed transaction.
+
+Use explorer pages to inspect confirmed chain facts such as a receipt or event.
+They do not verify that the configured WSS provider exposes pending transactions
+to this monitor.
+
 ## Fees and denominations
 
 PulseChain transactions in the project use the EIP-1559 fields
@@ -129,5 +143,7 @@ network facts.
   `pumptires/app/utils/gas_sampling.py`,
   `pumptires/app/utils/nonce_mgmt.py`, `pumptires/app/trading/wallet.py`.
 - Official and standards references: [PulseChain mainnet guide](https://gitlab.com/pulsechaincom/pulsechain-mainnet/-/blob/master/README.md),
+  [PulseChain Scan](https://scan.pulsechain.com/),
+  [OtterScan](https://otter.pulsechain.com/),
   [PulseChain explorer transaction example](https://otter.pulsechain.com/tx/0xf87488ff9df7a42c291169502f639d0b8660174b0133001ce77871e248fc6172),
   and [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559).
