@@ -1,0 +1,17 @@
+# Aderyn static analysis config for DegenScope Foundry layout.
+# Docs: https://cyfrin.gitbook.io/cyfrin-docs/aderyn-vs-code/run-aderyn-on-a-custom-project
+# CLI:  https://github.com/Cyfrin/aderyn
+# VS Code / Cursor extension: https://marketplace.visualstudio.com/items?itemName=Cyfrin.aderyn
+version = 1
+
+root = "."
+
+# foundry.toml sets src = "contracts" — keep Aderyn aligned.
+src = "contracts/"
+
+# Focus production vault(s); exclude tests/harnesses (analyzed separately by Foundry).
+include = ["contracts/PonsSniperVault.sol"]
+exclude = ["/test/", "/lib/", "/out/", "/cache/"]
+
+[env]
+FOUNDRY_PROFILE = "default"

@@ -1,0 +1,42 @@
+{
+  "case": "pink-socks",
+  "token": "0x86c8Cd239dF4bc4dF4c9fD3D2880EB764dAc70F0",
+  "classification": "Instant Launch",
+  "confidence": "CONFIRMED",
+  "launchTransaction": "0xcf3b62539e9eb2aed14788bc7b00a118425e6d9c6ee025c27ebad06763c606dd",
+  "blockNumber": 23697777,
+  "creator": "0xB44168a95d2884678e7Ec193F2eA15D03075aaDF",
+  "outerMethod": "LiquidityLauncher.multicall(bytes[])",
+  "valueWei": "0",
+  "tokenCreation": {
+    "factory": "0x000000e200088D55C39a11F609E5F667729ad49b",
+    "name": "Pink Socks",
+    "symbol": "Socks",
+    "decimals": 18,
+    "initialSupplyRaw": "1000000000000000000000000000",
+    "recipient": "0x00004c4ccc709Ef590F7C81102C0689F0263D4e9",
+    "metadata": {
+      "description": "",
+      "website": "",
+      "image": "",
+      "extraData": "0x7b2276223a312c2278566572696669636174696f6e546f6b656e223a2265794a3458326868626d52735a534936496d68686557526c626e70685a47467463794973496e686664584e6c636c39705a434936496a63774d6a59314e4455304d444d344e7a45794e7a49354e694973496e64686247786c644639685a4752795a584e7a496a6f694d4868434e4451784e6a68684f54566b4d6a67344e4459334f47553352574d784f544e474d6d56424d5456454d444d774e7a5668595552474969776961574630496a6f694d5463344e5451314d6a67344d4451304e694a392e4e396f697a6f785f52654533724b4d54443775313057624f62677649424f6c2d4e4a31727736726c636873227d"
+    }
+  },
+  "distribution": {
+    "strategy": "0x60D73b21cDf2EA846ab3d58699BBbb8F29d72491",
+    "amountRaw": "1000000000000000000000000000",
+    "configData": "0x0000000000000000000000001db6ad3344f1ae0a495b28b031b80cddd99f2fd0",
+    "feeBeneficiary": "0x1db6aD3344F1Ae0A495b28B031B80cDDd99f2FD0",
+    "salt": "0xfb46f336cef84eda3e5d20730ef7e6565dfedd48bdc4ec27cbf79992b892aa54",
+    "lpPositionTokenId": "429506",
+    "lpRecipient": "0x7198C32a497c09497e04C86cf8F77A244A9E4b8F"
+  },
+  "creatorBuy": {
+    "sameTransaction": false,
+    "note": "No creator purchase was evidenced in the launch receipt; later participation must be traced separately."
+  },
+  "evidence": [
+    "Robinhood RPC receipt and Blockscout decoded multicall",
+    "Official SDK Instant Launch strategy registry and matching v4 initialization logs"
+  ]
+}

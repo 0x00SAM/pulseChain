@@ -1,0 +1,27 @@
+{
+  "status": "CONFIRMED",
+  "transaction": "0x24352e7d600c19b7d8005a96cdcfb0aab14120b952c22722c091f0c053875107",
+  "blockNumber": 28147228,
+  "token": "0x6C28CEeb1D3f344416cBa1D20fE3BcC842d40C9C",
+  "poolId": "0x355a3db7ebe612356d4c6564610cf1ceb4b668dabb9238fbfe40ab850add987e",
+  "gasUsed": "2485517",
+  "events": [
+    "TokenCreated",
+    "DistributionInitialized",
+    "TokenLaunched",
+    "TokenDistributed",
+    "DistributionInitialized"
+  ],
+  "totalSupplyRaw": "1000000000000000000000000000",
+  "creatorBuyOutputRaw": "39820074277728894157502",
+  "creatorBuyRecipient": "0x64B0644a37723Dd17117472e6aa34D48682677a4",
+  "launcherTokenBalanceRaw": "0",
+  "universalRouterStrategyTokenBalanceRaw": "0",
+  "launcherNativeBalanceWei": "0",
+  "universalRouterStrategyNativeBalanceWei": "0",
+  "evidence": [
+    "RPC receipt and decoded official events",
+    "RPC totalSupply and balanceOf reads",
+    "RPC native balance reads"
+  ]
+}

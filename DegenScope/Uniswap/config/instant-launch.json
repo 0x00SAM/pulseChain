@@ -1,0 +1,46 @@
+{
+  "name": "Laa-Laa",
+  "symbol": "LAA",
+  "metadata": {
+    "description": "Laa-Laa is the yellow Teletubby from Hayden Adams' legendary 'Fighting the SEC Together' meme (May 2024). The original post paired Uniswap, Robinhood, Coinbase and MetaMask as Teletubbies standing united against the SEC. Now the same energy is back on Robinhood Chain with pools.trade. Eh-oh.",
+    "website": "https://x.com/haydenzadams/status/1787573484714901605",
+    "image": "https://ipfs.io/ipfs/bafybeidsirxifhzkldpo6ihp6dnqbzeyb3bio322d2q6l7qagmvbunncwa",
+    "extraData": "0x"
+  },
+  "creatorFeesEnabled": true,
+  "feeBeneficiary": "0x291B91ac99fDA7950939B98d99F71DEFa2092660",
+  "salt": "0x0000000000000000000000000000000000000000000000000000000000000001",
+  "atomicBuy": {
+    "enabled": true,
+    "ethAmount": "8000000000000000",
+    "recipient": "0x5c920533B04b54a6a4E77f6863c04Ea923D95e3e",
+    "slippageBps": 1000,
+    "deadlineSeconds": 600
+  },
+  "coordinator": {
+    "enabled": true,
+    "handoffOut": "research/launches/laa-coordinated-handoff.json",
+    "creatorBuy": {
+      "mode": "inLaunch"
+    },
+    "buyers": [
+      {
+        "id": "buyerA",
+        "signer": "buyerA",
+        "amountWei": "25900000000000000",
+        "slippageBps": 1000,
+        "recipient": "self",
+        "deadlineSeconds": 120
+      },
+      {
+        "id": "buyerB",
+        "signer": "buyerB",
+        "amountWei": "31700000000000000",
+        "slippageBps": 1000,
+        "recipient": "self",
+        "deadlineSeconds": 120
+      }
+    ],
+    "abortSecondaryOnCreatorFailure": true
+  }
+}

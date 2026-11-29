@@ -1,0 +1,15 @@
+# Local installs/build output
+node_modules/
+dist/
+
+# Secrets; keep the tracked .env.example visible
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Investigation/runtime output that may contain large raw RPC responses
+research/raw/**
+
+*.log
+.DS_Store

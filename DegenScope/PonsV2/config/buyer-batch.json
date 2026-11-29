@@ -1,0 +1,34 @@
+{
+  "enabled": true,
+  "quoteFreshnessSeconds": 120,
+  "buyers": [
+    {
+      "id": "buyerA",
+      "signer": "buyerA",
+      "amountWei": "30000000000000000",
+      "slippageBps": 1000,
+      "recipient": "self"
+    },
+    {
+      "id": "buyerB",
+      "signer": "buyerB",
+      "amountWei": "18900000000000000",
+      "slippageBps": 1000,
+      "recipient": "self"
+    },
+    {
+      "id": "buyerC",
+      "signer": "buyerC",
+      "amountWei": "13000000000000000",
+      "slippageBps": 1000,
+      "recipient": "self"
+    },
+    {
+      "id": "buyerD",
+      "signer": "buyerD",
+      "amountWei": "13000000000000000",
+      "slippageBps": 1000,
+      "recipient": "self"
+    }
+  ]
+}

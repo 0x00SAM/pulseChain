@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "chainId": 4663,
+  "token": "0x6C28CEeb1D3f344416cBa1D20fE3BcC842d40C9C",
+  "poolId": "0x355a3db7ebe612356d4c6564610cf1ceb4b668dabb9238fbfe40ab850add987e",
+  "poolKey": {
+    "currency0": "0x0000000000000000000000000000000000000000",
+    "currency1": "0x6C28CEeb1D3f344416cBa1D20fE3BcC842d40C9C",
+    "fee": 2500,
+    "tickSpacing": 60,
+    "hooks": "0x0000000000000000000000000000000000000000"
+  },
+  "launchTransaction": "0x24352e7d600c19b7d8005a96cdcfb0aab14120b952c22722c091f0c053875107",
+  "launchBlock": "28147228",
+  "creator": "0x64B0644a37723Dd17117472e6aa34D48682677a4",
+  "creatorBuy": {
+    "status": "confirmed",
+    "mode": "inLaunch",
+    "transaction": "0x24352e7d600c19b7d8005a96cdcfb0aab14120b952c22722c091f0c053875107",
+    "amountInWei": "100000000000000"
+  }
+}

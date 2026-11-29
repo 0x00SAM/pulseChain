@@ -1,0 +1,56 @@
+[
+  {
+    "type": "function",
+    "name": "launchAndBuy",
+    "inputs": [
+      {
+        "name": "params",
+        "type": "tuple",
+        "components": [
+          { "name": "name", "type": "string" },
+          { "name": "symbol", "type": "string" },
+          { "name": "logo", "type": "string" },
+          { "name": "description", "type": "string" },
+          {
+            "name": "socials",
+            "type": "tuple",
+            "components": [
+              { "name": "twitter", "type": "string" },
+              { "name": "telegram", "type": "string" },
+              { "name": "discord", "type": "string" },
+              { "name": "website", "type": "string" },
+              { "name": "farcaster", "type": "string" }
+            ]
+          },
+          { "name": "creatorFeeRecipient", "type": "address" },
+          { "name": "creatorTaxBps", "type": "uint16" },
+          { "name": "buybackEnabled", "type": "bool" },
+          { "name": "expectedEconomics", "type": "bytes32" },
+          { "name": "salt", "type": "bytes32" }
+        ]
+      },
+      { "name": "launchConfigId", "type": "uint256" },
+      { "name": "pairToken", "type": "address" },
+      { "name": "quoteIn", "type": "uint256" },
+      { "name": "minTokensOut", "type": "uint256" },
+      { "name": "recipient", "type": "address" },
+      { "name": "snipeTaxExemptions", "type": "address[]" }
+    ],
+    "outputs": [
+      { "name": "token", "type": "address" },
+      { "name": "curve", "type": "address" },
+      { "name": "tokensOut", "type": "uint256" }
+    ],
+    "stateMutability": "payable"
+  },
+  { "type": "error", "name": "ExemptionListTooLong", "inputs": [] },
+  { "type": "error", "name": "LaunchFeeNotPaid", "inputs": [] },
+  { "type": "error", "name": "NotWhitelisted", "inputs": [] },
+  { "type": "error", "name": "CreatorTaxTooHigh", "inputs": [] },
+  { "type": "error", "name": "LaunchEconomicsMismatch", "inputs": [{ "name": "expected", "type": "bytes32" }, { "name": "actual", "type": "bytes32" }] },
+  { "type": "error", "name": "PairTokenNotApproved", "inputs": [] },
+  { "type": "error", "name": "SlippageExceeded", "inputs": [{ "name": "actual", "type": "uint256" }, { "name": "minimum", "type": "uint256" }] },
+  { "type": "error", "name": "NativeValueMismatch", "inputs": [{ "name": "supplied", "type": "uint256" }, { "name": "expected", "type": "uint256" }] },
+  { "type": "error", "name": "UnexpectedNativeValue", "inputs": [] },
+  { "type": "error", "name": "ZeroAddress", "inputs": [] }
+]

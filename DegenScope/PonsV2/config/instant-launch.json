@@ -1,0 +1,61 @@
+{
+  "launchConfigId": 0,
+  "name": "Callouts Graph Agent",
+  "symbol": "GRAPH",
+  "metadata": {
+    "logo": "ipfs://bafkreihgjkpndmf5x64ruzriq7zpivimodwzvb2cdraqy5m52cc5fpxufq",
+    "description": "GRAPH is the access token for Callouts + Copy Trading. Hold $GRAPH to unlock higher tiers: track callers in real time, follow position changes, spot KOL convergence, analyze wallets and CAs, and copy trade from Telegram alerts.",
+    "socials": {
+      "twitter": "https://x.com/CallGraphAgent",
+      "telegram": "https://t.me/CalloutsGraphCommunity",
+      "discord": "",
+      "website": "https://www.pumpfuncallouts.twitgram.xyz/",
+      "farcaster": ""
+    },
+    "extraData": "0x"
+  },
+  "creatorFeeRecipient": "0x3f52CD9DfE7B02BbFCe710DF5F9774c0BF2BdB09",
+  "creatorTaxBps": 0,
+  "buybackEnabled": false,
+  "salt": "0x9c8457cb4e6a970365135238b475597187a7724fc98e9b3bee26ef512e5fc0dc",
+  "coordinator": {
+    "enabled": true,
+    "handoffOut": "../playground/out/pons_graph_launch_simulation/handoff.json",
+    "quoteFreshnessSeconds": 120,
+    "creatorBuy": {
+      "amountWei": "18880000000000000",
+      "slippageBps": 1000,
+      "recipient": "self"
+    },
+    "buyers": [
+      {
+        "id": "buyerA",
+        "signer": "buyerA",
+        "amountWei": "30000000000000000",
+        "slippageBps": 1000,
+        "recipient": "self"
+      },
+      {
+        "id": "buyerB",
+        "signer": "buyerB",
+        "amountWei": "18900000000000000",
+        "slippageBps": 1000,
+        "recipient": "self"
+      },
+      {
+        "id": "buyerC",
+        "signer": "buyerC",
+        "amountWei": "13000000000000000",
+        "slippageBps": 1000,
+        "recipient": "self"
+      },
+      {
+        "id": "buyerD",
+        "signer": "buyerD",
+        "amountWei": "13000000000000000",
+        "slippageBps": 1000,
+        "recipient": "self"
+      }
+    ]
+  }
+}
