@@ -104,6 +104,6 @@ These are research targets, not discovered ABI identifiers.
 - https://opuseco.com/yield — additional product, outside registry.
 - Six Sourcify records linked in registry.
 - https://docs.sourcify.dev/docs/api/ — current API usage.
-- [PulseChain knowledge base](../../PULSECHAIN_KNOWLEDGE.md) — existing repository network context.
+- [PulseChain knowledge base](../PULSECHAIN_KNOWLEDGE.md) — existing repository network context.
 
-**Handoff status:** six of six identities and verification records inspected; zero of six full source/ABI bodies or live state independently retrieved. Product research complete for the publicly visible descriptions, source-level study outstanding. Await the owner's next task; do not assume any integration or implementation goal.
+**Handoff status:** six of six identities and verification records inspected; zero of six full source/ABI bodies or live state independently retrieved. Product research complete for the publicly visible descriptions, source-level study outstanding. The authorized next research stage is specified in [HANDOFF.md](HANDOFF.md); do not assume any integration or implementation goal.
