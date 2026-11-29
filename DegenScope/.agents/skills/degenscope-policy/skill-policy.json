@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "repository": "DegenScope-V2-Production",
+  "default_selection": "minimal_applicable_set",
+  "states": [
+    "required",
+    "required_on_trigger",
+    "allowed_on_trigger",
+    "conditional_exception",
+    "disabled_by_default"
+  ],
+  "skills": [
+    {
+      "name": "superpowers:using-superpowers",
+      "state": "required",
+      "trigger": "Every task that uses Superpowers skills.",
+      "rule": "Load the applicable skill instructions before using the skill."
+    },
+    {
+      "name": "superpowers:brainstorming",
+      "state": "required_on_trigger",
+      "trigger": "Creative work, new behavior, or a feature whose intent/design is not already settled.",
+      "rule": "Use before implementation and obtain the required design approval."
+    },
+    {
+      "name": "superpowers:dispatching-parallel-agents",
+      "state": "allowed_on_trigger",
+      "trigger": "Two or more independent tasks can be safely separated without shared-state conflicts.",
+      "rule": "Use only when parallelism materially improves the task."
+    },
+    {
+      "name": "superpowers:executing-plans",
+      "state": "allowed_on_trigger",
+      "trigger": "An approved written implementation plan is being executed.",
+      "rule": "Use the plan's review checkpoints and do not expand scope silently."
+    },
+    {
+      "name": "superpowers:finishing-a-development-branch",
+      "state": "required_on_trigger",
+      "trigger": "Implementation is complete and branch integration options must be reviewed.",
+      "rule": "Use before merge, PR, or branch handoff decisions."
+    },
+    {
+      "name": "superpowers:receiving-code-review",
+      "state": "required_on_trigger",
+      "trigger": "The user supplies code-review feedback for implementation.",
+      "rule": "Verify the technical claim before changing code; do not agree performatively."
+    },
+    {
+      "name": "superpowers:requesting-code-review",
+      "state": "required_on_trigger",
+      "trigger": "A major implementation or a completion gate needs independent review.",
+      "rule": "Request review after evidence-backed verification."
+    },
+    {
+      "name": "superpowers:subagent-driven-development",
+      "state": "allowed_on_trigger",
+      "trigger": "The approved plan has independent tasks suitable for fresh subagents.",
+      "rule": "Use only when ownership and shared-state boundaries remain explicit."
+    },
+    {
+      "name": "superpowers:systematic-debugging",
+      "state": "required_on_trigger",
+      "trigger": "A bug, test failure, or unexpected behavior is being diagnosed.",
+      "rule": "Investigate live code, configuration, schemas, logs, history, and accepted artifacts before proposing a fix; production test reproduction remains barred until runtime closure."
+    },
+    {
+      "name": "superpowers:test-driven-development",
+      "state": "conditional_exception",
+      "trigger": "Only non-production work whose explicit contract requires TDD; never production implementation or remediation before runtime closure.",
+      "rule": "Red-first tests are disabled by default and regression-reproduction tests are prohibited for production work before runtime closure; post-closure tests are the final verification layer."
+    },
+    {
+      "name": "superpowers:using-git-worktrees",
+      "state": "disabled_by_default",
+      "trigger": "Only explicit user authorization for an isolated checkout.",
+      "rule": "DegenScope works in the main checkout by default; do not create or request a worktree otherwise."
+    },
+    {
+      "name": "superpowers:verification-before-completion",
+      "state": "required_on_trigger",
+      "trigger": "Before claiming work is complete, fixed, or passing.",
+      "rule": "Run proportionate verification and report actual evidence, including skipped checks."
+    },
+    {
+      "name": "superpowers:writing-plans",
+      "state": "required_on_trigger",
+      "trigger": "A multi-step implementation has requirements that need a handoff plan.",
+      "rule": "Make the plan decision-complete before implementation."
+    },
+    {
+      "name": "superpowers:writing-skills",
+      "state": "allowed_on_trigger",
+      "trigger": "Creating, updating, or verifying a skill.",
+      "rule": "Use only for skill-authoring work and preserve repository policy precedence."
+    },
+    {
+      "name": "degenscope-agent-efficiency",
+      "state": "required_on_trigger",
+      "trigger": "Either high-output work (shell-heavy exploration, broad repository discovery, large logs, or noisy test/build output) or settled implementation/prompt-authoring work where duplicate reads, speculative abstractions, unnecessary files/dependencies, or repeated inherited prose can be reduced without reducing contract coverage.",
+      "rule": "Understand the complete owned contract before optimizing it. Use bounded retrieval and the smallest complete implementation; treat RTK/Ponytail as optional subordinate tools; promote material compressed discoveries to raw/native evidence; require raw/native evidence for completeness, absence, exact diffs, security, schemas/migrations, provider/config contracts, replay/recovery, final verification, and completion claims; never compact task-specific production-contract flesh."
+    }
+  ]
+}
