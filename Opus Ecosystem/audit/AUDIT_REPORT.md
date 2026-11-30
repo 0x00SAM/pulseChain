@@ -259,3 +259,4 @@ flowchart LR
   PS -->|staker fee share PLS| STK
   WM -->|staker fee share + forfeits PLS| STK
 ```
+
